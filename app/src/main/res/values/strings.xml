@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Step Delta Helper</string>
+    <string name="rationale_title">Health Connect Permissions</string>
+    <string name="rationale_body">Step Delta Helper reads Samsung Health\'s cumulative daily step total from Health Connect every 15 minutes and writes back the positive step intervals.\n\nAll processing happens locally on your device. This app has no internet permission and never sends any data off your phone.</string>
+    <string name="rationale_permissions_header">Permissions used:</string>
+    <string name="rationale_perm_read">• Read steps: reads Samsung Health\'s daily step total.</string>
+    <string name="rationale_perm_write">• Write steps: writes 15-minute step intervals back to Health Connect.</string>
+    <string name="rationale_perm_bg">• Access data in the background: allows WorkManager to sync every 15 minutes while the app is closed.</string>
+    <string name="close">Close</string>
+</resources>
